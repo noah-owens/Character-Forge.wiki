@@ -21,13 +21,19 @@ stores arraylist of equipment
 - rollDie(int n) - reusable method for simulating the roll of a die with n sides
 - getters/setters
 
-![Character Class UML](images/ConceptualClasses/Character.png "A UML representation of the Character Class")
-
 ## CharClass
 ### Fields
 - Name
 - Hit Die
 - Features
+### Methods
+- generateHp(int level, int hitDie)
+
+## Stat
+### Fields
+- Name
+- Value
+
 
 ## Race
 ### Fields
@@ -43,3 +49,5 @@ stores arraylist of equipment
 ## Data Manager
 ### Methods
 - Read/Write Operations - for saving and loading character sheets made in Character Forge
+
+![UML Classes](images/ConceptualClasses/Classes.png "UML representations of the classes discussed on the page")
