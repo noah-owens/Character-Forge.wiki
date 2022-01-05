@@ -8,9 +8,7 @@
 - Race
 - Stats (includes HP)
 - Background
-
-stores arraylist of equipment
-
+*stores arraylist of equipment*
 ### Methods
 - generateStats() - randomly assign stats, possibly weighted by background
 - generateRace(Race r) - randomly assign race unless race is specified in parameters (maybe null check to see if undetermined race)
@@ -50,4 +48,5 @@ stores arraylist of equipment
 ### Methods
 - Read/Write Operations - for saving and loading character sheets made in Character Forge
 
+# Diagram
 ![UML Classes](images/ConceptualClasses/Classes.png "UML representations of the classes discussed on the page")
