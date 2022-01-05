@@ -32,7 +32,6 @@
 - Name
 - Value
 
-
 ## Race
 ### Fields
 - Name
@@ -43,6 +42,11 @@
 ### Fields
 - Name
 - Features
+
+## Feature
+### Fields
+- Level
+- Title
 
 ## Data Manager
 ### Methods
